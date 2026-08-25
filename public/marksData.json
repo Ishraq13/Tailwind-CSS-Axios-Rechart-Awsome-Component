@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Rahim",
+    "marks": {
+      "accounting": 85,
+      "finance": 78,
+      "math": 92
+    }
+  },
+  {
+    "id": 2,
+    "name": "Karim",
+    "marks": {
+      "accounting": 72,
+      "finance": 81,
+      "math": 76
+    }
+  },
+  {
+    "id": 3,
+    "name": "Nusrat",
+    "marks": {
+      "accounting": 90,
+      "finance": 88,
+      "math": 95
+    }
+  },
+  {
+    "id": 4,
+    "name": "Sakib",
+    "marks": {
+      "accounting": 68,
+      "finance": 74,
+      "math": 80
+    }
+  },
+  {
+    "id": 5,
+    "name": "Mim",
+    "marks": {
+      "accounting": 87,
+      "finance": 91,
+      "math": 89
+    }
+  },
+  {
+    "id": 6,
+    "name": "Hasan",
+    "marks": {
+      "accounting": 75,
+      "finance": 69,
+      "math": 73
+    }
+  },
+  {
+    "id": 7,
+    "name": "Tania",
+    "marks": {
+      "accounting": 94,
+      "finance": 90,
+      "math": 96
+    }
+  },
+  {
+    "id": 8,
+    "name": "Rafi",
+    "marks": {
+      "accounting": 79,
+      "finance": 82,
+      "math": 77
+    }
+  },
+  {
+    "id": 9,
+    "name": "Jannat",
+    "marks": {
+      "accounting": 88,
+      "finance": 85,
+      "math": 91
+    }
+  },
+  {
+    "id": 10,
+    "name": "Fahim",
+    "marks": {
+      "accounting": 91,
+      "finance": 87,
+      "math": 93
+    }
+  }
+]

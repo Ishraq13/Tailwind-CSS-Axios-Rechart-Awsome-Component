@@ -1,0 +1,43 @@
+[
+  {
+    "name": "Basic",
+    "price": "$29.99/month",
+    "id": 1,
+    "description": "Ideal for individuals who want essential gym access and basic fitness support.",
+    "features": [
+      "Access to gym facilities during regular hours",
+      "Unlimited use of cardio equipment",
+      "1 free personal training session",
+      "Access to basic fitness classes"
+    ]
+  },
+  {
+    "name": "Standard",
+    "price": "$49.99/month",
+    "popular": true,
+    "id": 2,
+    "description": "Perfect for members who want more flexibility and additional fitness benefits.",
+    "features": [
+      "Unlimited access to all gym facilities",
+      "Unlimited cardio and strength equipment",
+      "2 personal training sessions per month",
+      "Access to all group fitness classes",
+      "Free fitness assessment"
+    ]
+  },
+  {
+    "name": "Premium",
+    "price": "$79.99/month",
+    "id": 3,
+    "description": "Designed for members who want personalized training and premium fitness benefits.",
+    "features": [
+      "24/7 access to gym facilities",
+      "Unlimited cardio and strength equipment",
+      "4 personal training sessions per month",
+      "Unlimited group fitness classes",
+      "Personalized workout plan",
+      "Nutrition consultation",
+      "Monthly fitness progress tracking"
+    ]
+  }
+]
